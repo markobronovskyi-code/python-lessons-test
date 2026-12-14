@@ -4,6 +4,10 @@ import pygame
 class Enemy:
     def __init__(self, x, y):
         self.rect = pygame.Rect(x, y, 40, 40)
+        self.alive = True
+
+    def move(self, speed, direction):
+        self.rect.x += speed * direction
 
 
 enemies = []
